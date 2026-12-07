@@ -1,0 +1,1294 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#007f91"><title>Refill — LPU Campus Water Network</title><link rel="manifest" href="manifest.webmanifest"><style>
+:root{--primary:#007f91;--deep:#102c3c;--bg:#f1f7f8;--surface:#fff;--accent:#bcece6;--text:#183643;--muted:#607681;--line:#dbe8ea;--green:#15803d;--red:#b91c1c;--amber:#a16207;--shadow:0 5px 24px #102c3c08}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 'Plus Jakarta Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #27a9b8;outline-offset:3px}button{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:12px;padding:11px 15px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px}button:hover{border-color:var(--primary);background:#edf8f8}button.primary{background:var(--primary);color:white;border-color:var(--primary)}button.primary:hover{background:#006575}button.soft{background:#e2f3f3;border-color:transparent;color:#006b7b}button.ghost{background:transparent;border:0}button.danger{color:var(--red)}button:disabled{opacity:.5;cursor:not-allowed}a{color:var(--primary)}svg.ico{width:20px;height:20px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1.3px;line-height:1.17;font-weight:780}h2{font-size:19px;letter-spacing:-.45px}h3{font-size:15px;letter-spacing:-.2px}p{color:var(--muted)}small,.muted{color:var(--muted);font-size:12px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:1.4px;text-transform:uppercase;color:var(--primary)}.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.wrap{flex-wrap:wrap}.grow{flex:1;min-width:0}.stack{display:grid;gap:16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.wide{width:100%}.brand{display:flex;gap:11px;align-items:center;color:var(--deep);font-weight:850;font-size:27px;letter-spacing:-1.8px}.brandmark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--primary);color:white}.brandmark svg{width:26px;height:26px}.brand small{display:block;font-size:10px;font-weight:600;letter-spacing:.3px;color:var(--muted);line-height:1.2}.shell{min-height:100dvh}.side{width:244px;background:white;border-right:1px solid var(--line);position:fixed;top:0;bottom:0;left:0;display:flex;flex-direction:column;padding:28px 18px;gap:30px;z-index:20}.side nav{display:grid;gap:6px}.navbtn{justify-content:flex-start;border:0;color:#536e79;background:transparent;padding:12px 14px}.navbtn.active{color:#006a79;background:#e3f3f3}.sidefoot{margin-top:auto;display:grid;gap:12px}.workspace{margin-left:244px;min-height:100dvh}.topbar{height:72px;position:sticky;top:0;background:#f1f7f8f5;backdrop-filter:blur(15px);border-bottom:1px solid var(--line);z-index:10;display:flex;align-items:center;justify-content:space-between;padding:0 32px;gap:14px}.mobilebrand,.bottomnav{display:none}.content{max-width:1300px;padding:32px;margin:auto;display:grid;gap:24px}.subtitle{margin-top:7px}.demo{font-size:11px;border-radius:30px;padding:6px 10px;background:#e6efef;color:#49646d;font-weight:700;white-space:nowrap}.hero{background:var(--deep);color:white;border-radius:20px;padding:27px;position:relative;overflow:hidden;min-height:185px;display:grid;gap:15px;align-content:center}.hero:after{content:'';position:absolute;width:250px;height:250px;border-radius:50%;border:34px solid #bcece612;right:-87px;top:-90px;pointer-events:none}.hero .eyebrow{color:#a2e4df}.hero p,.hero small{color:#c7dee3}.hero h2{font-size:28px;line-height:1.2;letter-spacing:-.7px}.hero button{background:var(--accent);color:var(--deep);border:0;position:relative;z-index:1}.hero .row{position:relative;z-index:1}.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}.zonegrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.zone{display:grid;justify-items:start;gap:9px;padding:14px 12px;text-align:left;background:white;min-width:0}.zone svg{color:var(--primary);width:24px;height:24px}.zone.active{border-color:var(--primary);background:#e2f3f3}.zone small{font-size:11px;font-weight:500}.search{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:13px;background:white;padding:0 14px;color:var(--muted)}.search input{border:0;background:transparent;padding:13px 0;width:100%;outline:none;color:var(--text)}.filters{display:flex;gap:8px;flex-wrap:wrap}.chip{border-radius:30px;padding:7px 12px;min-height:36px;font-size:12px}.chip.active{background:#d9f0ef;color:#006a79;border-color:#8bcacb}.status{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:750;border-radius:30px;padding:5px 9px;white-space:nowrap}.status.Working{background:#dcfce7;color:#166534}.status.Limited{background:#fef3c7;color:#92400e}.status.Unavailable{background:#fee2e2;color:#991b1b}.status.Unknown{background:#e2e8f0;color:#475569}.status svg{width:13px;height:13px}.unit{padding:15px;border-radius:15px;border:1px solid var(--line);background:white;display:grid;gap:11px}.unit .symbol{width:42px;height:42px;display:grid;place-items:center;background:#e5f4f4;color:var(--primary);border-radius:12px;flex-shrink:0}.unit .unitopen{padding:0;border:0;min-height:auto;text-align:left;display:block;background:transparent;flex:1}.unit .unitopen:hover{color:var(--primary)}.unitfoot{border-top:1px solid #edf2f3;padding-top:10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}.unitfoot svg{width:15px;height:15px}.star{padding:7px;min-height:36px;border:0;background:transparent;color:#78909a}.star.saved{color:#a16207}.star.saved svg{fill:#facc15}.maparea{position:relative;overflow:hidden;border-radius:14px;background:#e7f0e9;border:1px solid #d7e5dd}.maparea>svg{display:block;width:100%;height:auto;aspect-ratio:1.18}.mapcontrols{position:absolute;right:12px;top:12px;display:grid;gap:6px}.mapcontrols button{padding:7px;min-height:34px;width:36px;height:36px;background:white}.mapcontrols button .ico{width:18px;height:18px}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:var(--muted)}.legend span:before{content:'';display:inline-block;background:var(--dot);width:9px;height:9px;border-radius:50%;margin-right:5px}.maplabel{font:600 11px system-ui;fill:#61766d}.maproute{stroke:#007f91;stroke-width:6;stroke-dasharray:8 5;fill:none;stroke-linecap:round}.mapmarker{cursor:pointer;outline:none}.mapmarker:focus circle{stroke:#102c3c;stroke-width:5}.mapmarker text{font:700 10px system-ui;fill:white;pointer-events:none}.field{display:grid;gap:6px}.field label,.field>span{font-weight:650;font-size:13px}.field input,.field select,.field textarea,select.control{border:1px solid var(--line);border-radius:11px;background:white;color:var(--text);padding:12px;width:100%;min-height:44px}.field textarea{resize:vertical;min-height:100px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.notice{background:#fff6e5;border:1px solid #f1dfb6;color:#815318;border-radius:12px;padding:13px;display:flex;align-items:flex-start;gap:10px}.notice p{color:inherit}.info{background:#e5f5f5;border-color:#c4e8e7;color:#135965}.metricgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.metric{background:white;border:1px solid var(--line);padding:17px;border-radius:15px}.metric strong{font-size:29px;letter-spacing:-1px;display:block}.detailgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.databox{background:#f4f8f8;border-radius:13px;padding:14px;display:grid;gap:5px}.databox strong{font-size:15px}.databox .ico{color:var(--primary)}.choicegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:600}.choice:has(input:checked){background:#e1f3f2;border-color:var(--primary)}input[type=radio],input[type=checkbox]{accent-color:var(--primary)}.steps{display:flex;gap:6px;margin-top:8px}.step{flex:1;border-top:4px solid #dce6e8;padding-top:7px;color:var(--muted);font-size:12px}.step.done{border-color:var(--primary);color:#006a79;font-weight:700}.ticket{display:grid;gap:12px}.empty{text-align:center;padding:30px;color:var(--muted);display:grid;gap:9px;justify-items:center}.empty svg{width:34px;height:34px;color:#91b1b9}.qr{max-width:230px;display:block;margin:0 auto;background:white;image-rendering:pixelated}.qr svg{width:100%;height:auto;display:block}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}th,td{padding:12px 10px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-size:11px;letter-spacing:.5px;text-transform:uppercase}td button{padding:8px 10px;min-height:36px}.bar{height:9px;background:#e1eeee;border-radius:10px;overflow:hidden}.bar div{height:100%;background:var(--primary);border-radius:10px}.toast{position:fixed;bottom:24px;right:24px;z-index:100;background:#102c3c;color:white;padding:14px 20px;border-radius:13px;box-shadow:0 8px 24px #0003;max-width:calc(100% - 32px)}.toast[hidden]{display:none}.dialog{position:fixed;inset:0;z-index:50;background:#102c3c80;display:grid;place-items:center;padding:18px}.dialog[hidden]{display:none}.dialog>div{width:min(100%,510px);max-height:90dvh;overflow:auto;background:white;border-radius:20px;padding:22px;display:grid;gap:15px}.footer{font-size:11px;color:var(--muted);padding:0 0 10px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.camera{width:100%;border-radius:14px;background:#102c3c;min-height:180px;object-fit:cover}.photo{max-width:100%;max-height:180px;border-radius:10px;object-fit:contain}.linklike{color:var(--primary);background:none;border:0;padding:0;min-height:30px}.origin{max-width:230px}.mobiletop{display:none}
+@media(max-width:1050px){.side{width:200px;padding:22px 12px}.workspace{margin-left:200px}.content{padding:24px}.topbar{padding:0 24px}.zonegrid{grid-template-columns:repeat(2,1fr)}.split{gap:16px}.panel{padding:16px}.metricgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.side{display:none}.workspace{margin-left:0}.topbar{height:65px;padding:0 16px}.mobilebrand{display:flex}.mobilebrand .brand{font-size:24px}.mobilebrand .brandmark{height:35px;width:35px;border-radius:11px}.mobilebrand .brandmark svg{width:22px;height:22px}.mobilebrand small{display:none}.desktopcrumb{display:none}.content{padding:18px 14px 100px;gap:18px}.split{grid-template-columns:1fr}.zonegrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.zone{padding:10px 6px;justify-items:center;text-align:center;gap:6px;font-size:11px}.zone small{display:none}.zone svg{width:22px;height:22px}.hero{padding:21px;min-height:165px}.hero h2{font-size:25px}.panel{padding:15px;border-radius:15px}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fffffffa;border-top:1px solid var(--line);padding:5px 8px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;backdrop-filter:blur(10px)}.bottomnav button{flex:1;border:0;background:transparent;display:grid;justify-items:center;gap:3px;padding:6px 2px;font-size:10px;color:#607681}.bottomnav button.active{color:var(--primary);background:#e9f5f5;border-radius:12px}.bottomnav .ico{width:21px;height:21px}.toast{bottom:86px;right:12px}.fields{grid-template-columns:1fr}.origin{max-width:170px}.mobiletop{display:flex}.desktoponly{display:none}.topbar .demo{font-size:10px}.choicegrid{gap:8px}.choice{padding:11px;font-size:12px}.detailgrid{gap:8px}.databox{padding:11px}.unit .status{font-size:10px;padding:5px 7px}.unit{padding:12px}.unit .symbol{width:36px;height:36px}.unit .star{padding:4px}.unitfoot{gap:8px}.unit h3{font-size:14px}.metric strong{font-size:25px}.maparea>svg{aspect-ratio:1.15}.footer{padding:0 0 15px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><div id="app"></div><div id="toast" class="toast" role="status" hidden></div><div id="modal" class="dialog" hidden></div>
+<script id="model">
+const ZONES=['Academic Blocks','Hostels','Sports Complex','Food Court'];
+const NODES={b38:{name:'Block 38',x:345,y:112},b34:{name:'Block 34',x:140,y:112},b32:{name:'Block 32',x:140,y:226},hostel:{name:'Hostels',x:75,y:348},sports:{name:'Sports Complex',x:405,y:350},food:{name:'Food Court',x:260,y:350},cross:{name:'Central walkway',x:260,y:226},east:{name:'East walkway',x:345,y:226},west:{name:'West walkway',x:75,y:226},north:{name:'North walkway',x:260,y:112}};
+const EDGES=[['b38','north',65],['north','b34',75],['b34','b32',90],['b32','cross',85],['cross','east',65],['east','b38',85],['west','b32',55],['west','hostel',100],['cross','food',95],['food','sports',135],['east','sports',100],['north','cross',90],['hostel','food',150]];
+const ISSUES=['Warm water','Empty tank','Leak / damaged tap','Cleanliness issue','No water flow','Other'];const STATUSES=['Working','Limited','Unavailable','Unknown'];const TEMPS=['Chilled','Room temperature','Warm','Unknown'];
+function seedState(){const now=new Date().toISOString();const base=[['B34-A','Block 34 · Cooler A','Academic Blocks','b34','Ground floor','East wing','By the stairs','Working','Chilled','2026-11-28','2026-12-01'],['B38-B','Block 38 · Cooler B','Academic Blocks','b38','Ground floor','West wing','Near the entrance','Unavailable','Unknown','2026-11-24','2026-11-30'],['B32-A','Block 32 · Cooler A','Academic Blocks','b32','First floor','North wing','Outside the corridor','Working','Room temperature','2026-11-25','2026-12-02'],['SC-C','Sports Complex · C','Sports Complex','sports','Ground floor','Courts','Near courts','Working','Chilled','2026-11-29','2026-12-02'],['H-A','Hostel · Cooler A','Hostels','hostel','Ground floor','Main lobby','Near reception','Limited','Warm','2026-11-22','2026-11-29'],['FC-A','Food Court · Cooler A','Food Court','food','Ground floor','Dining area','Near the seating area','Working','Chilled','2026-11-27','2026-12-03']];return {units:base.map(([id,name,zone,node,floor,wing,landmark,status,temp,service,clean])=>({id,name,zone,node,floor,wing,landmark,status,temp,service,clean,updated:now,source:'Illustrative seed',reason:id==='B38-B'?'Tank empty':id==='H-A'?'Warm water':'',peer:null,crowd:'Unknown',crowdAt:null,accessible:floor==='Ground floor'})),tickets:[],revision:0}}
+function applyAction(state,a,actor){const now=new Date().toISOString();const u=state.units.find(x=>x.id===a.unit);const t=state.tickets.find(x=>x.id===a.ticket);const admin=actor.staff;const fail=m=>{throw Error(m)};const cleanText=(v,n=200)=>String(v??'').trim().slice(0,n);if(!['report','peer','crowd'].includes(a.type)&&!admin)fail('Staff access required.');if(a.type==='report'){if(!u||!ISSUES.includes(a.issue))fail('Choose a valid unit and issue.');if(state.tickets.some(t=>t.owner===actor.device&&t.unit===u.id&&t.issue===a.issue&&t.stage<2))fail('You already have an open report for this issue.');if(a.issue==='Other'&&!cleanText(a.note))fail('Describe the issue.');let id='RF-'+(globalThis.crypto?.randomUUID?.()||Math.random().toString(36).slice(2)).slice(0,8).toUpperCase();state.tickets.unshift({id,owner:actor.device,unit:u.id,issue:a.issue,note:cleanText(a.note,500),photo:typeof a.photo==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(a.photo)&&a.photo.length<700000?a.photo:'',stage:0,created:now,assigned:null,fixed:null,desk:'Estate RO / Plumbing Desk',resolution:''});if(['Empty tank','No water flow','Cleanliness issue','Leak / damaged tap'].includes(a.issue)){u.status='Unavailable';u.reason=a.issue;u.updated=now;u.source='Student report · unverified'}else if(a.issue==='Warm water'){if(u.status!=='Unavailable'){u.status='Limited';u.reason=a.issue}u.temp='Warm';u.updated=now;u.source='Student report · unverified'}return id}if(a.type==='peer'){if(!u)fail('Unit not found.');if(u.peer?.device===actor.device&&Date.now()-Date.parse(u.peer.at)<3600000)fail('You already checked this point recently.');if(!['Working','Limited','Unavailable'].includes(a.status)||!TEMPS.includes(a.temp))fail('Choose a status and temperature.');u.peer={status:a.status,temp:a.temp,clean:a.clean===true,at:now,device:actor.device};return}if(a.type==='crowd'){if(!u||!['Quiet','Moderate','Busy'].includes(a.value))fail('Invalid queue update.');u.crowd=a.value;u.crowdAt=now;return}if(a.type==='assign'){if(!t||t.stage!==0)fail('Report is no longer pending.');t.stage=1;t.assigned=now;t.desk=cleanText(a.desk,100)||'Estate RO / Plumbing Desk';return}if(a.type==='resolve'){if(!t||t.stage!==1||!u||u.id!==t.unit)fail('Assign the report before resolving it.');if(!STATUSES.includes(a.status)||!TEMPS.includes(a.temp)||!cleanText(a.resolution))fail('Record the verified condition and resolution.');t.stage=2;t.fixed=now;t.resolution=cleanText(a.resolution,500);u.status=a.status;u.temp=a.temp;u.reason=a.status==='Working'?'':cleanText(a.reason||a.resolution,150);u.source='Staff verified';u.updated=now;return}if(a.type==='unit'){let target=u;if(!target){let id=cleanText(a.unit,24).toUpperCase();if(!/^[A-Z0-9-]{2,24}$/.test(id)||state.units.some(v=>v.id===id))fail('Enter a unique unit ID.');target={id,peer:null,crowd:'Unknown',crowdAt:null};state.units.push(target)}if(!cleanText(a.name)||!ZONES.includes(a.zone)||!NODES[a.node]||!STATUSES.includes(a.status)||!TEMPS.includes(a.temp))fail('Complete the required unit fields.');Object.assign(target,{name:cleanText(a.name),zone:a.zone,node:a.node,floor:cleanText(a.floor),wing:cleanText(a.wing),landmark:cleanText(a.landmark),status:a.status,temp:a.temp,reason:cleanText(a.reason),service:cleanText(a.service,10),clean:cleanText(a.clean,10),accessible:a.accessible===true,source:'Staff verified',updated:now});return}if(a.type==='reset'){Object.assign(state,seedState());return}fail('Unknown action.');}
+</script>
+<script>
+const QRCode=(()=>{const modules={},cache={};
+modules['./QR8bitByte']=function(require,module,exports){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+};
+modules['./QRBitBuffer']=function(require,module,exports){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+};
+modules['./QRErrorCorrectLevel']=function(require,module,exports){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+};
+modules['./QRMaskPattern']=function(require,module,exports){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+};
+modules['./QRMath']=function(require,module,exports){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+};
+modules['./QRMode']=function(require,module,exports){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+};
+modules['./QRPolynomial']=function(require,module,exports){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+};
+modules['./QRRSBlock']=function(require,module,exports){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+};
+modules['./QRUtil']=function(require,module,exports){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+};
+modules['./index']=function(require,module,exports){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+};
+function require(id){if(cache[id])return cache[id].exports;const m={exports:{}};cache[id]=m;modules[id](require,m,m.exports);return m.exports}return require("./index")})();
+</script>
+<script>
+const I={drop:'M12 3C9 8 5 12 5 16a7 7 0 0 0 14 0c0-4-4-8-7-13Z M8 16c0 2 1 3 3 4',home:'M3 10l9-7 9 7v10h-6v-6H9v6H3Z',map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z M9 3v15 M15 6v15',scan:'M4 8V4h4 M16 4h4v4 M20 16v4h-4 M8 20H4v-4 M3 12h18',report:'M8 4H5v17h14V4h-3 M8 3h8v4H8Z M8 11h8 M8 15h8',pin:'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z M12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',search:'M16 16l5 5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z',arrow:'M5 12h14 M13 6l6 6-6 6',back:'M19 12H5 M11 6l-6 6 6 6',school:'M3 21h18 M5 21V9l7-5 7 5v12 M9 21v-7h6v7 M12 8v2',bed:'M3 18V5 M3 15h18v3 M7 15V8h10a4 4 0 0 1 4 4v6 M3 18v3 M21 18v3',sports:'M7 3h10v6a5 5 0 0 1-10 0Z M7 5H3v3a4 4 0 0 0 4 4 M17 5h4v3a4 4 0 0 1-4 4 M12 14v5 M8 21h8',food:'M4 3v7a3 3 0 0 0 6 0V3 M7 3v18 M20 3c-4 0-5 5-5 9h5 M20 3v18',snow:'M12 2v20 M3 7l18 10 M3 17 21 7 M9 4l3 3 3-3 M9 20l3-3 3 3',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M12 7v5l4 2',check:'M5 12l4 4L19 6',x:'M6 6l12 12 M18 6 6 18',alert:'M12 3 2 21h20Z M12 9v4 M12 17h.01',help:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M9 9a3 3 0 1 1 4 3c-1 1-1 2-1 2 M12 17h.01',star:'M12 3l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z',shield:'M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z M8 12l3 3 5-6',users:'M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2 M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M17 4a4 4 0 0 1 0 7 M18 15a4 4 0 0 1 3 4v2',qr:'M3 3h7v7H3Z M14 3h7v7h-7Z M3 14h7v7H3Z M14 14h3v3h4v4h-7Z',plus:'M12 5v14 M5 12h14',minus:'M5 12h14',target:'M12 2v4 M12 18v4 M2 12h4 M18 12h4 M12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z',dashboard:'M3 3h7v8H3Z M14 3h7v5h-7Z M3 15h7v6H3Z M14 12h7v9h-7Z',settings:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M5 19l2-2 M17 7l2-2',bell:'M18 8a6 6 0 0 0-12 0c0 7-3 8-3 9h18c0-1-3-2-3-9 M10 21h4',camera:'M3 7h4l2-3h6l2 3h4v13H3Z M12 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8',logout:'M10 3H4v18h6 M9 12h12 M17 8l4 4-4 4',refresh:'M20 7a8 8 0 1 0 0 10 M20 3v5h-5',info:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z M12 11v6 M12 7h.01',walk:'M13 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M7 21l4-7-1-5 4 1 3 4h4 M11 14l4 3 2 4 M10 9l-3 4H4',menu:'M4 6h16 M4 12h16 M4 18h16',leaf:'M20 3C7 3 3 9 5 16c3 7 16 4 15-13Z M4 21 16 9'};
+const icon=n=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I[n]||I.drop}"/></svg>`;const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const $=id=>document.getElementById(id);const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};const KEY='refill-demo-v3';let device=load('refill-device',null)||((globalThis.crypto?.randomUUID?.()||Math.random().toString(36).slice(2)+Date.now()));store('refill-device',device);let state=load(KEY,seedState()),shared=false,staff=false,screen='home',unitId=null,zone='All zones',origin=load('refill-origin','b38'),filter='All',query='',sort='Recommended',fav=load('refill-favorites',[]),reportFilter='All',mapZoom=1,routeTo=null,cameraStream=null,cameraLoop=null,photoData='',toastTimer,staffTab='queue',busy=false;
+const unit=id=>state.units.find(u=>u.id===id);const timeFmt=s=>s?new Date(s).toLocaleString([], {dateStyle:'medium',timeStyle:'short'}):'Not recorded';const dateFmt=s=>s?new Date(s+'T12:00:00').toLocaleDateString([], {day:'numeric',month:'short',year:'numeric'}):'Not recorded';const age=s=>{if(!s)return'Not recorded';let m=Math.max(0,Math.round((Date.now()-Date.parse(s))/60000));return m<1?'Just now':m<60?`${m} min ago`:m<1440?`${Math.floor(m/60)} hr ago`:`${Math.floor(m/1440)} days ago`};const effective=u=>Date.now()-Date.parse(u.updated)>24*3600000&&u.status!=='Unavailable'?'Unknown':u.status;const status=u=>{let s=effective(u);return `<span class="status ${s}">${icon(({Working:'check',Limited:'alert',Unavailable:'x',Unknown:'help'})[s])}${s}</span>`};
+function distances(from){let d={},prev={},todo=new Set(Object.keys(NODES));Object.keys(NODES).forEach(k=>d[k]=Infinity);d[from]=0;while(todo.size){let a=[...todo].sort((x,y)=>d[x]-d[y])[0];todo.delete(a);if(!Number.isFinite(d[a]))break;for(let [x,y,w] of EDGES){let b=x===a?y:y===a?x:null;if(b&&d[a]+w<d[b]){d[b]=d[a]+w;prev[b]=a}}}return {d,prev}}
+function dist(u){return distances(origin).d[u.node]??Infinity}function minutes(u){return Math.max(1,Math.ceil((dist(u)+25)/85))}function routeNodes(to){let {prev}=distances(origin),p=[to],last=to;while(last!==origin&&prev[last]){last=prev[last];p.unshift(last)}return p}function recommendation(exclude){return state.units.filter(u=>u.id!==exclude&&effective(u)==='Working').sort((a,b)=>dist(a)-dist(b)||(a.temp==='Chilled'?-1:1)-(b.temp==='Chilled'?-1:1))[0]}function ranked(){let list=state.units.filter(u=>(zone==='All zones'||u.zone===zone)&&(!query||[u.name,u.id,u.zone,u.floor,u.wing,u.landmark].join(' ').toLowerCase().includes(query.toLowerCase()))&&(filter==='All'||filter==='Working'&&effective(u)==='Working'||filter==='Chilled'&&u.temp==='Chilled'&&effective(u)==='Working'||filter==='Saved'&&fav.includes(u.id)||filter==='Accessible'&&u.accessible));const score=u=>dist(u)+(effective(u)==='Working'?0:effective(u)==='Limited'?220:effective(u)==='Unknown'?350:1000)+(u.temp==='Chilled'?0:40);return list.sort((a,b)=>sort==='Nearest'?dist(a)-dist(b):score(a)-score(b))}
+function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3500)}function stopCamera(){if(cameraLoop)clearInterval(cameraLoop);cameraLoop=null;if(cameraStream)cameraStream.getTracks().forEach(t=>t.stop());cameraStream=null}function modal(html){$('modal').innerHTML=`<div role="dialog" aria-modal="true">${html}</div>`;$('modal').hidden=false;setTimeout(()=>$('modal').querySelector('input,select,button')?.focus(),30)}function closeModal(){$('modal').hidden=true;$('modal').innerHTML=''}function modalTitle(t){return `<div class="row between"><h2>${esc(t)}</h2><button class="ghost" aria-label="Close" onclick="closeModal()">${icon('x')}</button></div>`}
+async function api(path,body){let r=await fetch('/api/'+path,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json','X-Refill-Device':device},body:body===undefined?undefined:JSON.stringify(body),cache:'no-store'});let data=await r.json();if(!r.ok)throw Error(data.error||'Request failed');return data}async function sync(){if(!shared)return;const s=await api('state');state=s.state;staff=s.staff;if(screen==='staff'&&!staff)screen='home';}async function action(a){if(busy)return null;busy=true;try{let result;if(shared){let data=await api('action',a);state=data.state;result=data.result}else{let next=JSON.parse(JSON.stringify(state));result=applyAction(next,a,{staff,device});next.revision=state.revision+1;state=next;store(KEY,state)}return result??true}catch(e){toast(e.message);return null}finally{busy=false}}async function boot(){if(location.protocol!=='file:'){try{const r=await api('state');if(r.state){shared=true;state=r.state;staff=r.staff}}catch{}if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('./sw.js').catch(()=>{})}readRoute();render();if(shared)setInterval(async()=>{if(document.hidden||busy||!$('modal').hidden||!['home','map','reports','staff'].includes(screen)||document.activeElement?.matches('input,select,textarea'))return;try{let rev=state.revision;await sync();if(state.revision!==rev)render()}catch{}},6000)}
+function readRoute(){let p=new URLSearchParams(location.hash.slice(1));let v=p.get('view');let u=p.get('unit')||new URLSearchParams(location.search).get('unit');if(u&&unit(u)){unitId=u;screen=v==='report'?'report':v==='qr'?'qr':v==='map'?'map':'detail';if(v==='map')routeTo=u}else if(['home','map','scan','reports','about','staff'].includes(v))screen=v==='staff'&&!staff?'home':v;else screen='home'}function go(v,id=null,replace=false){stopCamera();closeModal();screen=v;unitId=id;routeTo=v==='map'?id:null;photoData='';const p=new URLSearchParams({view:v});if(id)p.set('unit',id);try{history[replace?'replaceState':'pushState'](null,'','#'+p.toString())}catch{}render();window.scrollTo(0,0)}window.addEventListener('popstate',()=>{stopCamera();closeModal();readRoute();render()});function openUnit(id){if(unit(id))go('detail',id)}function goRoute(id){go('map',id)}function changeOrigin(v){if(!NODES[v])return;origin=v;store('refill-origin',v);render()}function setZone(z){zone=z;render()}function setFilter(f){filter=f;render()}function setSort(s){sort=s;render()}function setQuery(v){query=v;const l=$('results');if(l)l.innerHTML=results();const m=$('mapmount');if(m)m.innerHTML=mapPanel();}function toggleFav(id){fav=fav.includes(id)?fav.filter(x=>x!==id):[...fav,id];store('refill-favorites',fav);render();toast(fav.includes(id)?'Water point saved':'Removed from favourites')}
+function brand(){return `<div class="brand"><span class="brandmark">${icon('drop')}</span><div>refill<span style="color:#007f91">.</span><small>LPU CAMPUS WATER NETWORK</small></div></div>`}const navs=[['home','home','Home'],['map','map','Map'],['scan','scan','Scan QR'],['reports','report','My reports']];function activeNav(){return ['detail','qr','report'].includes(screen)?'home':screen}function navBtn(n){return `<button class="navbtn ${activeNav()===n[0]?'active':''}" onclick="go('${n[0]}')">${icon(n[1])}<span>${n[2]}</span></button>`}function shell(body){return `<div class="shell"><aside class="side">${brand()}<div class="stack" style="gap:8px"><div class="eyebrow" style="padding-left:12px;color:#78909a">Student workspace</div><nav>${navs.map(navBtn).join('')}</nav></div><div class="sidefoot"><div class="databox"><span class="eyebrow">Campus pilot</span><strong>Team P16 · INT335</strong><small>Illustrative campus data</small></div><button class="navbtn" onclick="go('about')">${icon('info')} About project</button><button class="navbtn ${screen==='staff'?'active':''}" onclick="openStaff()">${icon('shield')} Staff portal</button></div></aside><div class="workspace"><header class="topbar"><div class="mobilebrand">${brand()}</div><div class="desktopcrumb row">${icon(screen==='staff'?'shield':'pin')} <b>${screen==='staff'?'Maintenance workspace':'LPU · Campus water network'}</b></div><div class="row"><span class="demo">${shared?'Shared demo':'Offline demo'}</span><button class="ghost" title="Updates" aria-label="Updates" onclick="showUpdates()">${icon('bell')}</button><button class="ghost mobiletop" aria-label="More options" onclick="moreMenu()">${icon('menu')}</button></div></header><main class="content" id="main">${body}<div class="footer">REFILL. · Team P16 · INT335 Design Thinking · Illustrative water points, route distances, and maintenance records. Not a water-safety certification.</div></main></div><nav class="bottomnav" aria-label="Student navigation">${navs.map(navBtn).join('')}</nav></div>`}function intro(k,t,p){return `<div class="stack" style="gap:6px"><div class="eyebrow">${k}</div><h1>${t}</h1><p>${p}</p></div>`}function back(){return `<div><button class="ghost" onclick="go('home')">${icon('back')} Back to water points</button></div>`}function originField(){return `<div class="row wrap"><span class="muted">${icon('pin')} </span><label for="origin" style="font-weight:650">Your starting point</label><select id="origin" class="control origin" onchange="changeOrigin(this.value)">${Object.entries(NODES).map(([id,n])=>`<option value="${id}" ${origin===id?'selected':''}>${n.name}</option>`).join('')}</select><small>Demo walking routes</small></div>`}function unitCard(u){return `<article class="unit"><div class="row"><span class="symbol">${icon('drop')}</span><button class="unitopen" onclick="openUnit('${u.id}')"><h3>${esc(u.name)}</h3><small>${esc(u.floor)} · ${esc(u.wing)}</small></button>${status(u)}<button class="star ${fav.includes(u.id)?'saved':''}" aria-label="${fav.includes(u.id)?'Remove saved':'Save'} ${esc(u.name)}" onclick="toggleFav('${u.id}')">${icon('star')}</button></div><div class="unitfoot"><span class="row" style="gap:5px">${icon(u.temp==='Chilled'?'snow':'drop')} ${esc(u.temp)}</span><span class="row" style="gap:5px">${icon('walk')} ${minutes(u)} min</span><span class="grow"></span><button class="linklike" onclick="openUnit('${u.id}')">Details ${icon('arrow')}</button></div>${u.reason?`<small>${esc(u.reason)} · ${esc(u.source)}</small>`:''}</article>`}function empty(text,ic='search'){return `<div class="empty">${icon(ic)}<p>${text}</p></div>`}function results(){let l=ranked();return `<div class="row between"><small>${l.length} water point${l.length===1?'':'s'} · ${zone==='All zones'?'All campus zones':esc(zone)}</small></div>${l.map(unitCard).join('')||empty('No matching water points. Try another filter.')}`}
+function mapPanel(){let selected=unit(routeTo),d=selected?routeNodes(selected.node):[],colors={Working:'#15803d',Limited:'#b45309',Unavailable:'#b91c1c',Unknown:'#64748b'},visible=ranked();if(selected&&!visible.some(u=>u.id===selected.id))visible=[...visible,selected];let byNode={};let markers=visible.map(u=>{let n=NODES[u.node],i=byNode[u.node]||0;byNode[u.node]=i+1;let x=n.x+(i%3)*16- (i?4:0),y=n.y-16-Math.floor(i/3)*18;return `<g class="mapmarker" role="button" tabindex="0" aria-label="${esc(u.name)}, ${effective(u)}" onclick="openUnit('${u.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openUnit('${u.id}')}"><circle cx="${x}" cy="${y}" r="14" fill="${colors[effective(u)]}" stroke="white" stroke-width="3"/><path d="M${x-3} ${y+2}q3 4 6 0c1-2-1-4-3-7-2 3-4 5-3 7" fill="white"/></g>`}).join('');let o=NODES[origin];let vbW=480/mapZoom,vbH=410/mapZoom;let center=selected?NODES[selected.node]:o;let vx=Math.max(0,Math.min(480-vbW,center.x-vbW/2)),vy=Math.max(0,Math.min(410-vbH,center.y-vbH/2));return `<div class="stack" style="gap:10px"><div class="row between"><h2>Campus map</h2><small>Schematic · not to scale</small></div><div class="maparea"><svg viewBox="${vx} ${vy} ${vbW} ${vbH}" role="img" aria-label="Illustrative campus water-point map"><rect width="480" height="410" fill="#e7f0e9"/><g fill="#d3e4d9" stroke="#c4d9ca"><rect x="26" y="27" width="166" height="66" rx="9"/><rect x="300" y="27" width="151" height="66" rx="9"/><rect x="89" y="152" width="98" height="55" rx="8"/><rect x="18" y="280" width="113" height="102" rx="9"/><rect x="205" y="288" width="101" height="94" rx="9"/><rect x="356" y="278" width="103" height="109" rx="9"/></g><g stroke="#fafcf9" stroke-width="20" stroke-linecap="round" fill="none">${EDGES.map(([a,b])=>`<path d="M${NODES[a].x} ${NODES[a].y}L${NODES[b].x} ${NODES[b].y}"/>`).join('')}</g><g class="maplabel" text-anchor="middle"><text x="110" y="55">BLOCK 34</text><text x="375" y="55">BLOCK 38</text><text x="138" y="180">BLOCK 32</text><text x="73" y="310">HOSTELS</text><text x="256" y="315">FOOD COURT</text><text x="408" y="310">SPORTS</text><text x="260" y="248">CENTRAL WALKWAY</text></g>${d.length>1?`<polyline class="maproute" points="${d.map(k=>NODES[k].x+','+NODES[k].y).join(' ')}"/>`:''}<circle cx="${o.x}" cy="${o.y}" r="11" fill="#007f91" stroke="white" stroke-width="4"/><circle cx="${o.x}" cy="${o.y}" r="3" fill="white"/>${markers}</svg><div class="mapcontrols"><button aria-label="Zoom in" onclick="zoom(0.3)">${icon('plus')}</button><button aria-label="Zoom out" onclick="zoom(-0.3)">${icon('minus')}</button><button aria-label="Reset map" onclick="mapZoom=1;render()">${icon('target')}</button></div></div><div class="legend">${Object.entries(colors).map(([s,c])=>`<span style="--dot:${c}">${s}</span>`).join('')}<span style="--dot:#007f91">Start</span></div>${selected?`<div class="databox"><b>Route to ${esc(selected.name)}</b><div>${dist(selected)+25} m · about ${minutes(selected)} min</div><small>${d.map(k=>NODES[k].name).join(' → ')} → ${esc(selected.landmark)}</small><button class="soft" onclick="openUnit('${selected.id}')">Water-point details</button></div>`:''}</div>`}function zoom(n){mapZoom=Math.min(2.2,Math.max(1,mapZoom+n));render()}
+function filterControls(){return `<div class="search">${icon('search')}<input id="query" type="search" aria-label="Search water points" placeholder="Search block, hostel or cooler ID" value="${esc(query)}" oninput="setQuery(this.value)"></div><div class="row wrap between"><div class="filters">${['All','Working','Chilled','Accessible','Saved'].map(f=>`<button class="chip ${filter===f?'active':''}" onclick="setFilter('${f}')">${f==='Saved'?'★ ':''}${f}</button>`).join('')}</div><select class="control" aria-label="Sort results" style="width:auto;padding:8px;font-size:12px" onchange="setSort(this.value)">${['Recommended','Nearest'].map(s=>`<option ${sort===s?'selected':''}>${s}</option>`).join('')}</select></div>`}function zones(){return `<div class="row between"><h2>Explore campus</h2><button class="linklike" onclick="setZone('All zones')">All zones ${icon('arrow')}</button></div><div class="zonegrid">${ZONES.map((z,i)=>`<button class="zone ${zone===z?'active':''}" onclick="setZone('${z}')">${icon(['school','bed','sports','food'][i])}<b>${['Blocks','Hostels','Sports','Food court'][i]}</b><small>${state.units.filter(u=>u.zone===z).length} water points</small></button>`).join('')}</div>`}function homePage(){let r=recommendation();return `${intro('Campus discovery','Where’s your next refill?','Find a working water point before you walk.')}${originField()}<div class="split"><div class="stack"><div class="hero"><div class="eyebrow">Nearest working point</div>${r?`<h2>${esc(r.name)}</h2><p>${minutes(r)} min walk · ${esc(r.temp)} · ${esc(r.floor)}</p><div class="row wrap"><button onclick="goRoute('${r.id}')">${icon('pin')} Get directions ${icon('arrow')}</button><button class="ghost" style="background:#ffffff15;color:white" onclick="openUnit('${r.id}')">View details</button></div>`:`<h2>No verified working point</h2><p>Check available reports and choose another zone.</p>`}</div>${zones()}<div class="row between"><h2>Water points nearby</h2><button class="linklike" onclick="go('map')">Map view ${icon('map')}</button></div>${filterControls()}<div id="results" class="stack" style="gap:10px">${results()}</div></div><div class="stack"><div class="panel" id="mapmount">${mapPanel()}</div><div class="panel stack"><div class="row between"><h2>Campus at a glance</h2>${icon('drop')}</div><div class="detailgrid">${['Working','Limited','Unavailable','Unknown'].map(s=>`<div class="databox"><small>${s}</small><strong style="font-size:23px">${state.units.filter(u=>effective(u)===s).length}</strong></div>`).join('')}</div><small>Demo status is based on sample records and local reports.</small></div><div class="panel row"><span class="brandmark">${icon('qr')}</span><div class="grow"><h3>At a water cooler?</h3><p>Scan its unique QR code to check status or report an issue.</p></div><button class="soft" aria-label="Scan QR" onclick="go('scan')">${icon('arrow')}</button></div></div></div>`}function mapPage(){return `${intro('Campus discovery','Explore the campus map','Select your starting point and a water point to preview a route.')}${originField()}${filterControls()}<div class="split"><div class="panel" id="mapmount">${mapPanel()}</div><div class="stack" id="results">${results()}</div></div>`}
+function detailPage(){let u=unit(unitId);if(!u)return empty('Water point not found.');let alt=recommendation(u.id);return `${back()}<div class="row between wrap"><div>${intro('Water point · '+esc(u.id),esc(u.name),'Status and maintenance information')}</div><button class="${fav.includes(u.id)?'soft':''}" onclick="toggleFav('${u.id}')">${icon('star')} ${fav.includes(u.id)?'Saved':'Save point'}</button></div><div class="split"><div class="stack"><div class="panel stack"><div class="row between"><h2>Current condition</h2>${status(u)}</div><div class="detailgrid"><div class="databox">${icon('snow')}<small>Temperature</small><strong>${esc(u.temp)}</strong></div><div class="databox">${icon('walk')}<small>Estimated walk</small><strong>${minutes(u)} min · ${dist(u)+25} m</strong></div></div><small>Source: ${esc(u.source)} · Updated ${age(u.updated)} (${timeFmt(u.updated)})</small>${effective(u)==='Unavailable'?`<div class="notice">${icon('alert')}<div><b>${esc(u.reason||'Unavailable')}</b><p>Please choose another refill point.</p></div></div>${alt?`<div class="databox"><small>Nearest working alternative from your starting point</small><strong>${esc(alt.name)}</strong><small>${minutes(alt)} min · ${esc(alt.temp)}</small><button class="primary" onclick="openUnit('${alt.id}')">Go to nearest working ${icon('arrow')}</button></div>`:''}`:`<button class="primary wide" onclick="goRoute('${u.id}')">${icon('pin')} Get directions</button>`}${effective(u)==='Unknown'?`<div class="notice">${icon('info')}<p>Status is stale or unknown; confirm before relying on it.</p></div>`:''}</div><div class="panel stack"><h2>Exact location</h2><div class="databox"><small>${esc(u.zone)}</small><strong>${esc(u.floor)} · ${esc(u.wing)}</strong><p>${esc(u.landmark)}</p><small>${u.accessible?'Step-free access indicated (sample)':'Step-free access not confirmed'}</small></div><button class="soft" onclick="go('qr','${u.id}')">${icon('qr')} View unit QR code</button></div><div class="panel stack"><div class="row between"><h2>Fault reporting</h2>${icon('report')}</div><p>Something wrong? Send the maintenance team the exact unit ID and issue.</p><button class="primary wide" onclick="go('report','${u.id}')">Report a fault ${icon('arrow')}</button></div></div><div class="stack"><div class="panel stack"><div class="row between"><h2>Maintenance history</h2>${icon('shield')}</div><div class="detailgrid"><div class="databox"><small>RO filter serviced</small><strong>${dateFmt(u.service)}</strong></div><div class="databox"><small>Tank cleaned</small><strong>${dateFmt(u.clean)}</strong></div></div><small>${u.source==='Illustrative seed'?'Sample maintenance dates; not independently verified.':'Records are entered in the demo by staff.'} Cleanliness and service records do not certify drinking-water safety.</small></div><div class="panel stack"><h2>Community check-in</h2>${u.peer?`<div class="databox"><b>${esc(u.peer.status)} · ${esc(u.peer.temp)}</b><span>${u.peer.clean?'Visibly clean reported':'Cleanliness not confirmed'}</span><small>Student observation · ${age(u.peer.at)} · Unverified</small></div>`:`<p>No recent student check-in recorded.</p>`}<button class="soft" onclick="peerModal('${u.id}')">${icon('check')} Confirm current condition</button></div><div class="panel stack"><h2>Queue indicator</h2><p>${esc(u.crowd)} · ${age(u.crowdAt)}${u.crowdAt?' · Student-reported':''}</p><div class="filters">${['Quiet','Moderate','Busy'].map(v=>`<button class="chip ${u.crowd===v?'active':''}" onclick="crowd('${u.id}','${v}')">${v}</button>`).join('')}</div></div></div></div>`}
+function opts(list,selected){return list.map(v=>`<option ${v===selected?'selected':''}>${esc(v)}</option>`).join('')}function peerModal(id){let u=unit(id);modal(`${modalTitle('Confirm water-point condition')}<p>Share what you actually observe. Your check-in is not a safety certification.</p><form class="stack" onsubmit="submitPeer(event,'${id}')"><div class="field"><label>Current status</label><select name="status">${opts(['Working','Limited','Unavailable'],effective(u))}</select></div><div class="field"><label>Temperature</label><select name="temp">${opts(TEMPS,u.temp)}</select></div><label class="row"><input name="clean" type="checkbox"> The area looks visibly clean</label><button class="primary">Submit check-in</button></form>`)}async function submitPeer(e,id){e.preventDefault();let f=new FormData(e.target);if(await action({type:'peer',unit:id,status:f.get('status'),temp:f.get('temp'),clean:f.has('clean')})){closeModal();render();toast('Community check-in recorded')}}async function crowd(id,value){if(await action({type:'crowd',unit:id,value})){render();toast('Queue estimate updated')}}
+function reportPage(){let u=unit(unitId);if(!u)return empty('Water point not found');return `<div><button class="ghost" onclick="openUnit('${u.id}')">${icon('back')} Back to unit</button></div>${intro('Report a fault','Tell us what’s wrong.','No student login required. Your report identifies the exact cooler.')}<div class="split"><form class="panel stack" onsubmit="submitReport(event)"><div class="databox"><small>Unit ID · ${esc(u.id)}</small><strong>${esc(u.name)}</strong><small>${esc(u.floor)} · ${esc(u.wing)}</small></div><h2>Select an issue</h2><div class="choicegrid">${ISSUES.map((s,i)=>`<label class="choice"><input type="radio" name="issue" value="${esc(s)}" required>${icon(['snow','drop','settings','shield','x','help'][i])}${esc(s)}</label>`).join('')}</div><div class="field"><label for="note">Additional details (optional, required for Other)</label><textarea id="note" name="note" maxlength="500" placeholder="Describe what you noticed..."></textarea></div><div class="field"><label for="photo">Photo evidence (optional)</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp" onchange="loadPhoto(this)"><div id="photopreview"></div><small>Do not include people, personal details or student ID cards.</small></div><button class="primary wide" id="submitreport">Submit report ${icon('arrow')}</button></form><div class="panel stack"><h2>What happens next?</h2><div class="steps"><div class="step done">1 · Reported</div><div class="step">2 · Assigned</div><div class="step">3 · Fixed</div></div><p>Maintenance receives the unit ID, issue and optional evidence. The report appears in My reports, where you can track the progress.</p><div class="notice info">${icon('info')}<p>Demo repair target: within 24 hours after assignment. Not a confirmed campus service guarantee.</p></div></div></div>`}async function loadPhoto(input){photoData='';$('photopreview').innerHTML='';let f=input.files[0];if(!f)return;if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>12e6){input.value='';toast('Choose a JPEG, PNG or WebP smaller than 12 MB');return}try{let img=await createImageBitmap(f),scale=Math.min(1,800/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);img.close();photoData=c.toDataURL('image/jpeg',.75);$('photopreview').innerHTML=`<img class="photo" src="${photoData}" alt="Selected evidence preview">`}catch{toast('Could not read image');input.value=''}}async function submitReport(e){e.preventDefault();let f=new FormData(e.target);$('submitreport').disabled=true;let id=await action({type:'report',unit:unitId,issue:f.get('issue'),note:f.get('note'),photo:photoData});if(id){go('reports');toast('Report submitted · '+id)}else $('submitreport').disabled=false}
+function myTickets(){return state.tickets.filter(t=>t.owner===device)}function stageText(t){return ['Reported','Repair in progress','Fixed'][t.stage]}function ticketCard(t){let u=unit(t.unit);return `<div class="panel ticket"><div class="row between"><div><div class="eyebrow">${esc(t.id)}</div><h3>${esc(t.issue)}</h3></div><span class="status ${['Unknown','Limited','Working'][t.stage]}">${stageText(t)}</span></div><p>${esc(u?.name||t.unit)} · ${timeFmt(t.created)}</p>${t.note?`<p>${esc(t.note)}</p>`:''}<div class="steps">${['Reported','Assigned','Fixed'].map((s,i)=>`<div class="step ${t.stage>=i?'done':''}">${s}</div>`).join('')}</div><div class="detailgrid"><div class="databox"><small>Responsible desk</small><strong>${esc(t.desk)}</strong></div><div class="databox"><small>${t.stage===2?'Resolved at':'Demo repair target'}</small><strong>${t.stage===2?timeFmt(t.fixed):'Within 24 hr of assignment'}</strong></div></div>${t.resolution?`<div class="databox"><small>Repair note</small>${esc(t.resolution)}</div>`:''}<button class="soft" onclick="openUnit('${t.unit}')">View water point</button></div>`}function reportsPage(){let tickets=myTickets().filter(t=>reportFilter==='All'||reportFilter==='Open'&&t.stage===0||reportFilter==='In progress'&&t.stage===1||reportFilter==='Fixed'&&t.stage===2);return `${intro('Your activity','My reports','Track the progress of reports submitted from this browser.') }<div class="filters">${['All','Open','In progress','Fixed'].map(s=>`<button class="chip ${reportFilter===s?'active':''}" onclick="reportFilter='${s}';render()">${s}</button>`).join('')}</div><div class="split">${tickets.map(ticketCard).join('')||`<div class="panel">${empty('No reports here yet. Choose a water point to report a fault.','report')}<button class="primary wide" onclick="go('home')">Find a water point</button></div>`}</div>`}
+function scanPage(){return `${intro('Quick access','Scan a water-point QR','Open a unit directly from the code attached to the cooler.')}<div class="split"><div class="panel stack"><div style="min-height:180px;display:grid;place-items:center;background:#e3f3f3;border-radius:15px;color:#007f91" id="camerabox"><div style="text-align:center">${icon('scan').replace('class="ico"','class="ico" style="width:80px;height:80px"')}<p>Point your camera at the QR code</p></div></div><button class="primary" onclick="startCamera()">${icon('camera')} Start camera scan</button><small>Requires camera permission, HTTPS or localhost, and browser QR detection support. You can also use your phone’s native camera.</small></div><form class="panel stack" onsubmit="lookup(event)"><h2>Enter unit ID manually</h2><div class="field"><label for="lookupid">Unit ID or QR link</label><input id="lookupid" required placeholder="e.g. B34-A" autocomplete="off"></div><button class="primary">Open water point ${icon('arrow')}</button><div class="notice info">${icon('info')}<p>For the demo, select any known unit below.</p></div><select class="control" aria-label="Example unit" onchange="if(this.value)openUnit(this.value)"><option value="">Choose an example water point</option>${state.units.map(u=>`<option value="${u.id}">${esc(u.name)} (${u.id})</option>`).join('')}</select></form></div>`}function parseCode(v){let t=v.trim();try{let url=new URL(t);t=new URLSearchParams(url.hash.slice(1)).get('unit')||url.searchParams.get('unit')||t}catch{}return t.toUpperCase()}function lookup(e){e.preventDefault();let id=parseCode($('lookupid').value);if(unit(id))openUnit(id);else toast('Unknown water-point ID')}async function startCamera(){if(!('BarcodeDetector'in window)||!navigator.mediaDevices?.getUserMedia){toast('Camera QR detection is unavailable. Use your phone camera or manual entry.');return}try{stopCamera();const detector=new BarcodeDetector({formats:['qr_code']});cameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}}});$('camerabox').innerHTML='<video class="camera" id="video" autoplay playsinline muted></video>';let video=$('video');video.srcObject=cameraStream;cameraLoop=setInterval(async()=>{if(!video.isConnected){stopCamera();return}try{let codes=await detector.detect(video);if(codes.length){let id=parseCode(codes[0].rawValue);if(unit(id)){stopCamera();openUnit(id)}else toast('Unknown QR code')}}catch{}},400)}catch(e){stopCamera();toast('Could not access camera. Use manual entry.')}}
+function qrSvg(value){let qr=new QRCode(-1,1);qr.addData(value);qr.make();let n=qr.getModuleCount(),path='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x))path+=`M${x+4} ${y+4}h1v1h-1z`;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+8} ${n+8}" shape-rendering="crispEdges" role="img" aria-label="Scannable QR code"><rect width="100%" height="100%" fill="white"/><path d="${path}" fill="#000"/></svg>`}function qrPage(){let u=unit(unitId),base=location.protocol==='file:'?'':location.origin+location.pathname;return `<div><button class="ghost" onclick="openUnit('${u.id}')">${icon('back')} Back to unit</button></div>${intro('Unit identity','Water-point QR label','Print and attach this label at the corresponding cooler.')}<div class="split"><div class="panel stack" id="printlabel" style="text-align:center">${brand()}<h2>${esc(u.name)}</h2><div class="qr" id="qrimage">${qrSvg(base?base+'#view=detail&unit='+u.id:u.id)}</div><h2>UNIT ${u.id}</h2><p>Scan to check status or report a fault</p><small>Refill · Illustrative campus pilot</small></div><div class="panel stack"><h2>QR link settings</h2><p>Use the deployed website address for a QR code students can scan from their phones. In offline mode, the default code encodes only the unit ID.</p><div class="field"><label>Public or LAN website URL</label><input id="qrbase" type="url" value="${esc(base)}" placeholder="https://your-site.example/" oninput="updateQR()"></div><button class="primary" onclick="downloadQR()">Save QR as SVG</button><button class="soft" onclick="printLabel()">Print QR label</button><small>For phone scans on a local network, enter the computer’s LAN address, not localhost.</small></div></div>`}function updateQR(){let u=unit(unitId),v=$('qrbase').value.trim();try{if(v){let a=new URL(v);if(!['http:','https:'].includes(a.protocol))return;a.hash='view=detail&unit='+u.id;v=a.href}$('qrimage').innerHTML=qrSvg(v||u.id)}catch{}}function downloadQR(){let s=$('qrimage').innerHTML,b=new Blob([s],{type:'image/svg+xml'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=unitId+'-QR.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}function printLabel(){let w=window.open('','_blank');if(!w){toast('Allow pop-ups to print the label');return}w.document.write('<html><title>Refill QR label</title><style>body{font:18px system-ui;text-align:center;padding:30px}svg.ico{display:none}.qr svg{width:240px}.brand small{display:block}</style>'+ $('printlabel').innerHTML+'</html>');w.document.close();w.print()}
+function openStaff(){if(staff){go('staff');return}modal(`${modalTitle('Maintenance staff sign in')}<p>${shared?'Enter the staff password configured on the demo server.':'Offline demo access only. This password does not secure local browser data.'}</p><form class="stack" onsubmit="login(event)"><div class="field"><label>Staff password</label><input type="password" name="password" required autocomplete="current-password" placeholder="Enter password"></div><button class="primary">${icon('shield')} Sign in</button></form><small>Default demonstration password: refill-demo (change it in shared mode).</small>`)}async function login(e){e.preventDefault();let password=new FormData(e.target).get('password');try{if(shared){let r=await api('login',{password});staff=r.staff;await sync()}else{if(password!=='refill-demo')throw Error('Incorrect demo password');staff=true}closeModal();go('staff');toast('Staff workspace opened')}catch(e){toast(e.message)}}async function logout(){try{if(shared){await api('logout',{});await sync()}staff=false;go('home')}catch(e){toast(e.message)}}function staffPage(){if(!staff)return `<div class="panel">${empty('Staff sign-in required','shield')}<button onclick="openStaff()">Sign in</button></div>`;let counts=[['Total water points',state.units.length],['Operational',state.units.filter(u=>effective(u)==='Working').length],['Unavailable',state.units.filter(u=>effective(u)==='Unavailable').length],['Open reports',state.tickets.filter(t=>t.stage<2).length]];return `<div class="row between wrap">${intro('Maintenance workspace','Campus operations','Manage water-point conditions, service records and fault reports.')}<button onclick="logout()">${icon('logout')} Sign out</button></div><div class="metricgrid">${counts.map(([k,v])=>`<div class="metric"><small>${k}</small><strong>${v}</strong></div>`).join('')}</div><div class="filters">${[['queue','Maintenance queue'],['units','Water points'],['analytics','Analytics']].map(([v,l])=>`<button class="chip ${staffTab===v?'active':''}" onclick="staffTab='${v}';render()">${l}</button>`).join('')}</div>${staffTab==='queue'?queuePage():staffTab==='units'?staffUnits():analytics()}<div class="row wrap"><button class="danger" onclick="resetModal()">${icon('refresh')} Reset demo data</button><small>${shared?'Resets shared demo records for everyone.':'Resets this browser only.'}</small></div>`}
+function queuePage(){let tickets=state.tickets.filter(t=>reportFilter==='All'||reportFilter==='Open'&&t.stage===0||reportFilter==='In progress'&&t.stage===1||reportFilter==='Fixed'&&t.stage===2);return `<div class="panel stack"><div class="row between wrap"><h2>Maintenance queue</h2><select class="control" style="width:auto" aria-label="Filter queue" onchange="reportFilter=this.value;render()">${opts(['All','Open','In progress','Fixed'],reportFilter)}</select></div>${tickets.length?`<div class="tablewrap"><table><thead><tr><th>Ticket / Unit</th><th>Issue</th><th>Progress</th><th>Action</th></tr></thead><tbody>${tickets.map(t=>`<tr><td><b>${esc(t.id)}</b><br><small>${esc(t.unit)}</small></td><td>${esc(t.issue)}<br><small>${age(t.created)}</small></td><td><span class="status ${['Unknown','Limited','Working'][t.stage]}">${stageText(t)}</span></td><td><button class="soft" onclick="ticketModal('${t.id}')">${t.stage===0?'Assign':t.stage===1?'Resolve':'View'}</button></td></tr>`).join('')}</tbody></table></div>`:empty('No matching maintenance tickets. Submit a student report to test the workflow.','report')}</div>`}function ticketModal(id){let t=state.tickets.find(t=>t.id===id),u=unit(t.unit);modal(`${modalTitle(t.id+' · '+t.unit)}<div class="databox"><strong>${esc(t.issue)}</strong><small>${timeFmt(t.created)} · ${stageText(t)}</small>${t.note?`<p>${esc(t.note)}</p>`:''}${t.photo?`<img class="photo" src="${esc(t.photo)}" alt="Report evidence">`:''}</div>${t.stage===0?`<form class="stack" onsubmit="assignTicket(event,'${id}')"><div class="field"><label>Assign responsible desk</label><input name="desk" value="${esc(t.desk)}" required maxlength="100"></div><button class="primary">Assign repair</button></form>`:t.stage===1?`<form class="stack" onsubmit="resolveTicket(event,'${id}')"><p>Verify the actual condition after repair; do not assume it is chilled or working.</p><div class="fields"><div class="field"><label>Verified status</label><select name="status">${opts(STATUSES,u.status)}</select></div><div class="field"><label>Verified temperature</label><select name="temp">${opts(TEMPS,u.temp)}</select></div></div><div class="field"><label>Resolution note</label><textarea required name="resolution" maxlength="500" placeholder="What was fixed? What condition was verified?"></textarea></div><button class="primary">Mark ticket fixed</button></form>`:`<div class="databox"><small>Repair note</small>${esc(t.resolution)}<small>${timeFmt(t.fixed)}</small></div>`}`)}async function assignTicket(e,id){e.preventDefault();let f=new FormData(e.target);if(await action({type:'assign',ticket:id,desk:f.get('desk')})){closeModal();render();toast('Repair assigned')}}async function resolveTicket(e,id){e.preventDefault();let f=new FormData(e.target),t=state.tickets.find(t=>t.id===id);if(await action({type:'resolve',ticket:id,unit:t.unit,status:f.get('status'),temp:f.get('temp'),resolution:f.get('resolution')})){closeModal();render();toast('Ticket resolved and verified condition saved')}}
+function staffUnits(){return `<div class="panel stack"><div class="row between"><h2>Water point inventory</h2><button class="primary" onclick="editUnit()">${icon('plus')} Add unit</button></div><div class="tablewrap"><table><thead><tr><th>Unit</th><th>Status</th><th>Temperature</th><th>Actions</th></tr></thead><tbody>${state.units.map(u=>`<tr><td><b>${esc(u.id)}</b><br><small>${esc(u.name)}</small></td><td>${status(u)}</td><td>${esc(u.temp)}</td><td><div class="row"><button onclick="editUnit('${u.id}')">Edit</button><button onclick="go('qr','${u.id}')">QR</button></div></td></tr>`).join('')}</tbody></table></div></div>`}function editUnit(id){let u=unit(id)||{id:'',name:'',zone:ZONES[0],node:'b34',floor:'Ground floor',wing:'',landmark:'',status:'Unknown',temp:'Unknown',service:'',clean:'',reason:'',accessible:false};modal(`${modalTitle(id?'Edit '+id:'Add water point')}<form class="stack" onsubmit="saveUnit(event)"><div class="fields"><div class="field"><label>Unit ID</label><input name="unit" value="${esc(u.id)}" required pattern="[A-Za-z0-9-]{2,24}" ${id?'readonly':''}></div><div class="field"><label>Name</label><input name="name" value="${esc(u.name)}" required></div><div class="field"><label>Campus zone</label><select name="zone">${opts(ZONES,u.zone)}</select></div><div class="field"><label>Map node</label><select name="node">${Object.entries(NODES).map(([k,n])=>`<option value="${k}" ${k===u.node?'selected':''}>${n.name}</option>`).join('')}</select></div>${[['floor','Floor'],['wing','Wing'],['landmark','Landmark'],['reason','Condition note']].map(([k,l])=>`<div class="field"><label>${l}</label><input name="${k}" value="${esc(u[k])}"></div>`).join('')}<div class="field"><label>Status</label><select name="status">${opts(STATUSES,u.status)}</select></div><div class="field"><label>Temperature</label><select name="temp">${opts(TEMPS,u.temp)}</select></div><div class="field"><label>RO service date</label><input type="date" name="service" value="${esc(u.service)}"></div><div class="field"><label>Tank cleaning date</label><input type="date" name="clean" value="${esc(u.clean)}"></div></div><label class="row"><input type="checkbox" name="accessible" ${u.accessible?'checked':''}> Step-free access confirmed in demo</label><button class="primary">Save verified record</button></form>`)}async function saveUnit(e){e.preventDefault();let f=new FormData(e.target),a=Object.fromEntries(f);a.type='unit';a.unit=a.unit.toUpperCase();a.accessible=f.has('accessible');if(await action(a)){closeModal();render();toast('Water point saved')}}function analytics(){let n=state.tickets.length,res=state.tickets.filter(t=>t.stage===2),avg=res.length?Math.round(res.reduce((s,t)=>s+(Date.parse(t.fixed)-Date.parse(t.created))/60000,0)/res.length):null;return `<div class="split"><div class="panel stack"><h2>Reported issues</h2>${ISSUES.map(i=>{let c=state.tickets.filter(t=>t.issue===i).length;return `<div class="stack" style="gap:5px"><div class="row between"><span>${esc(i)}</span><b>${c}</b></div><div class="bar"><div style="width:${n?100*c/n:0}%"></div></div></div>`}).join('')}</div><div class="panel stack"><h2>Resolution performance</h2><div class="databox"><small>Resolved reports</small><strong>${res.length} of ${n}</strong></div><div class="databox"><small>Mean report-to-fix time</small><strong>${avg===null?'Not enough data':avg+' min'}</strong></div><small>Statistics are computed from demo tickets, not actual university operations.</small></div></div>`}function resetModal(){modal(`${modalTitle('Reset all demo data?')}<p>This deletes reports and returns all water points to their sample state. This cannot be undone.</p><button class="danger" onclick="resetDemo()">Reset demo</button><button onclick="closeModal()">Cancel</button>`)}async function resetDemo(){if(await action({type:'reset'})){closeModal();render();toast('Demo reset')}}
+function showUpdates(){let t=myTickets();modal(`${modalTitle('Report updates')}${t.length?t.slice(0,6).map(t=>`<div class="databox"><strong>${esc(t.id)} · ${stageText(t)}</strong><small>${esc(t.unit)} · ${esc(t.issue)}</small></div>`).join(''):empty('No report updates yet.','bell')}<button class="primary" onclick="go('reports')">View my reports</button>`)}function moreMenu(){modal(`${modalTitle('More options')}<button onclick="go('about')">${icon('info')} About project</button><button onclick="openStaff()">${icon('shield')} Staff portal</button>${staff?`<button onclick="logout()">${icon('logout')} Sign out</button>`:''}`)}function aboutPage(){return `${intro('INT335 · Team P16','The Empty Bottle Problem','Refill is a design-thinking prototype for campus drinking-water discovery and maintenance.')}<div class="split"><div class="panel stack"><h2>Our approach</h2><p>Find working refill points before walking, check their condition, and report problems directly using a unique unit ID.</p><div class="databox"><strong>Discover → Check → Refill → Report → Repair</strong><small>Adapted from the project’s student journey and testing feedback.</small></div><h2>Project team</h2><p>Aakriti · Nehal Ali · Md. Aaquil · Prabhal Preet Kaur</p><small>Mentor: Mr. Rakshit Bansal · Section K3P25VM</small></div><div class="panel stack"><h2>Prototype boundaries</h2><p>All map locations, routes, maintenance data and operational conditions are illustrative. No live sensor or LPU maintenance integration exists. Student observations are unverified, and do not establish potable water safety.</p><p>${shared?'Shared demo mode: reports are stored on the demo server.':'Offline mode: reports and edits stay in this browser.'}</p><button onclick="openStaff()">${icon('shield')} Staff workspace</button></div></div>`}function render(){let page=({home:homePage,map:mapPage,detail:detailPage,report:reportPage,reports:reportsPage,scan:scanPage,qr:qrPage,staff:staffPage,about:aboutPage})[screen]||homePage;$('app').innerHTML=shell(page())}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal()});window.addEventListener('storage',e=>{if(e.key===KEY&&!shared){state=load(KEY,seedState());render()}});boot();
+</script></body></html>
